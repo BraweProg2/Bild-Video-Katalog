@@ -35,7 +35,7 @@ in Jahresordnern katalogisiert und durchsuchbar macht.
 ## Start
 
     python BildVideoKatalog.py
-    bildvideokatalog.exe - bildvideokatalog.pyw converted with PyInstaller
+    BildVideoKatalog.exe - BildVideoKatalog.pyw converted with PyInstaller
 
 ## Daten
 
